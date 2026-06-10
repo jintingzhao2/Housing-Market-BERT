@@ -1,0 +1,11 @@
+transformers
+torchvision
+torch      
+vaderSentiment
+requests
+yfinance
+python-dotenv
+streamlit   
+plotly          
+pandas
+us
