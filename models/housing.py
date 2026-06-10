@@ -13,5 +13,5 @@ class HousingBertModel(BaseModel):
         return {
             "positive": by_name.get("seller", 0.0),
             "negative": by_name.get("buyer", 0.0),
-            "neutral": 0.0,
+            "neutral": by_name.get("neutral", 0.0),
         }

@@ -13,7 +13,7 @@ os.environ.setdefault("HF_HUB_DISABLE_PROGRESS_BARS", "1")
 torch.manual_seed(RANDOM_SEED)
 load_dotenv()
 
-LABELS = ["buyer", "seller"]
+LABELS = ["buyer", "seller", "neutral"]
 LABELS_TO_ID = dict(zip(LABELS, range(len(LABELS))))
 
 
